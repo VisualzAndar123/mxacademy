@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MX Academy Lebanon | All-Inclusive Motocross Training in Batroun</title>
+    <meta name="description" content="MX Academy Lebanon offers premier motocross training in Ebrine, Batroun. All-inclusive packages with expert instructors and top safety gear.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #FFFFFF;
+            --secondary-color: #1E1E1E;
+            --accent-color: #FF4500;
+            --heading-font: 'Bebas Neue', sans-serif;
+            --body-font: 'Open Sans', sans-serif;
+            --transition: all 0.3s ease;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --border-radius: 4px;
+        }
+
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--body-font);
+            color: var(--secondary-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--heading-font);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 12px 28px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--body-font);
+        }
+
+        .btn:hover {
+            background-color: #e03e00;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-color);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            background-color: var(--primary-color);
+            box-shadow: var(--shadow);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--heading-font);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        header.scrolled .logo {
+            color: var(--secondary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            color: var(--primary-color);
+            font-weight: 500;
+            position: relative;
+        }
+
+        header.scrolled .nav-links a {
+            color: var(--secondary-color);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            bottom: -5px;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .action-icons {
+            display: flex;
+            align-items: center;
+        }
+
+        .action-icons a {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-left: 20px;
+            transition: var(--transition);
+        }
+
+        header.scrolled .action-icons a {
+            color: var(--secondary-color);
+        }
+
+        .action-icons a:hover {
+            color: var(--accent-color);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        header.scrolled .hamburger {
+            color: var(--secondary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--primary-color);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('data:image/jpeg;base64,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') no-repeat center center/cover;
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            margin-bottom: 30px;
+            font-size: 4rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Booking Section */
+        .booking {
+            background-color: #f8f8f8;
+        }
+
+        .booking-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .package-details, .booking-form {
+            background-color: var(--primary-color);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .icon-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .icon-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .icon-list i {
+            color: var(--accent-color);
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .pricing {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f8f8f8;
+            border-radius: var(--border-radius);
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        .discounts {
+            margin-top: 15px;
+        }
+
+        .discounts li {
+            margin-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: var(--body-font);
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            border-color: var(--accent-color);
+            outline: none;
+        }
+
+        .calendar-placeholder {
+            background-color: #f8f8f8;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+            border: 2px dashed #ddd;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-item i {
+            color: var(--accent-color);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            width: 30px;
+        }
+
+        .social-icons {
+            display: flex;
+            margin-top: 30px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border-radius: 50%;
+            margin-right: 15px;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-5px);
+        }
+
+        .map-container {
+            height: 450px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #f8f8f8;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .team-member {
+            background-color: var(--primary-color);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+
+        .member-img {
+            height: 300px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .member-info {
+            padding: 20px;
+        }
+
+        .member-name {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 60px 0 30px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-family: var(--heading-font);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .footer-nav {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 30px;
+        }
+
+        .footer-nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .footer-nav li {
+            margin-left: 30px;
+        }
+
+        .footer-nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .footer-social a {
+            margin-left: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-social a:hover {
+            color: var(--accent-color);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .booking-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-nav,
+            .footer-social {
+                justify-content: center;
+            }
+            
+            .footer-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .footer-nav li {
+                margin: 0 15px 10px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background-color: var(--primary-color);
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                transition: var(--transition);
+                z-index: 999;
+                box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .nav-links a {
+                color: var(--secondary-color);
+                font-size: 1.2rem;
+            }
+            
+            .hamburger {
+                display: block;
+                z-index: 1001;
+            }
+            
+            .action-icons {
+                margin-right: 50px;
+            }
+            
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section {
+                padding: 60px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .package-details, 
+            .booking-form {
+                padding: 20px;
+            }
+            
+            .team {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">MX ACADEMY</a>
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+            
+            <div class="action-icons">
+                <a href="https://wa.me/96103566730" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://maps.google.com/?q=Ebrine,Batroun,Lebanon" aria-label="Google Maps">
+                    <i class="fas fa-map-marker-alt"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="fade-in">MX Academy: Unleash Your Inner Rider in the Heart of Lebanon</h1>
+            <a href="#booking" class="btn">Book Your Ride</a>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking" id="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Motocross Experience</h2>
+            
+            <div class="booking-container">
+                <div class="package-details fade-in">
+                    <h3>Our Motocross Training Package</h3>
+                    
+                    <h4>What We Provide:</h4>
+                    <ul class="icon-list">
+                        <li><i class="fas fa-motorcycle"></i> Bike</li>
+                        <li><i class="fas fa-helmet-safety"></i> Full Safety Gear</li>
+                        <li><i class="fas fa-flag-checkered"></i> Track Entrance</li>
+                        <li><i class="fas fa-user-tie"></i> Expert Instructors</li>
+                    </ul>
+                    
+                    <h4>Course Structure:</h4>
+                    <p>2 x 30-minute sessions with a break in between (1 hour of total riding time)</p>
+                    
+                    <h4>Requirements:</h4>
+                    <ul class="icon-list">
+                        <li><i class="fas fa-user"></i> Age: 5+</li>
+                        <li><i class="fas fa-bicycle"></i> Must know how to ride a bicycle on two wheels</li>
+                        <li><i class="fas fa-tshirt"></i> Sportswear recommended under the MX gear we provide</li>
+                    </ul>
+                    
+                    <div class="pricing">
+                        <h4>Pricing:</h4>
+                        <div class="price">$100 per rider</div>
+                        
+                        <h5>Group Discounts:</h5>
+                        <ul class="discounts">
+                            <li>4–6 riders: 5% OFF</li>
+                            <li>8–12 riders: 10% OFF</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="booking-form fade-in">
+                    <h3>Schedule Your Session</h3>
+                    
+                    <div class="calendar-placeholder">
+                        <p>Google Calendar Integration</p>
+                    </div>
+                    
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="riders">Number of Riders</label>
+                            <input type="number" id="riders" class="form-control" min="1" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Requested Date</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">Preferred Time</label>
+                            <input type="time" id="time" class="form-control" required>
+                        </div>
+                        
+                        <button type="submit" class="btn">Book Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <h3>Get In Touch</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+96103566730">+961 03 566 730</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:info@mxacademylebanon.com">info@mxacademylebanon.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Ebrine, Batroun, Lebanon</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="https://wa.me/96112345678" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://instagram.com/mxacademylebanon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://maps.google.com/?q=Ebrine,Batroun,Lebanon" aria-label="Google Maps">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="map-container fade-in">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3300.656168681999!2d35.65821531521722!3d34.16718098057625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1521f6b8fd89a7a5%3A0x6b9b0c7c1b5c5b5c!2sBatroun%2C%20Lebanon!5e0!3m2!1sen!2slb!4v1620000000000!5m2!1sen!2slb"
+                        width="600"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            
+            <div class="about-content fade-in">
+                <h3>Our Story</h3>
+                <p>MX Academy was founded with a passion for motocross and a vision to bring professional training to the heart of Lebanon. Located in the beautiful region of Ebrine, Batroun, our facility offers riders of all skill levels the opportunity to experience the thrill of motocross in a safe and controlled environment.</p>
+                
+                <p>Our mission is to foster a love for the sport while prioritizing safety, skill development, and respect for the environment. We believe that motocross is more than just a sport—it's a way to build confidence, discipline, and camaraderie.</p>
+            </div>
+            
+            <div class="team">
+                <div class="team-member fade-in">
+                    <div class="member-img" style="background-image: url('https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');"></div>
+                    <div class="member-info">
+                        <h3 class="member-name">Karim Alameddine</h3>
+                        <p>Head Instructor with over 15 years of professional motocross experience. Certified by the International Motocross Federation and multiple Lebanese national champion.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <div class="member-img" style="background-image: url('https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');"></div>
+                    <div class="member-info">
+                        <h3 class="member-name">Jad Haddad</h3>
+                        <p>Safety and Training Specialist with certifications in first aid and emergency response. Jad ensures all our riders have a safe and enjoyable experience on the track.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div>
+                    <div class="footer-logo">MX ACADEMY</div>
+                    <p>Premier motocross training in the heart of Lebanon.</p>
+                </div>
+                
+                <div>
+                    <nav class="footer-nav">
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#booking">Booking</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#about">About Us</a></li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="footer-social">
+                        <a href="https://wa.me/96112345678" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://instagram.com/mxacademylebanon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://maps.google.com/?q=Ebrine,Batroun,Lebanon" aria-label="Google Maps">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 MX Academy | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "MX Academy",
+        "description": "Premier motocross training facility in Ebrine, Batroun, Lebanon offering all-inclusive motocross training packages.",
+        "url": "https://mxacademylebanon.com",
+        "telephone": "+96112345678",
+        "email": "info@mxacademylebanon.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Ebrine",
+            "addressLocality": "Batroun",
+            "addressCountry": "Lebanon"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "34.167181",
+            "longitude": "35.658215"
+        },
+        "openingHours": "Mo-Su 08:00-18:00",
+        "priceRange": "$$",
+        "serviceType": "Motocross Training",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Motocross Training Packages",
+            "itemListElement": [{
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "All-Inclusive Motocross Training",
+                    "description": "2 x 30-minute sessions with a break in between (1 hour of total riding time). Includes bike, full safety gear, track entrance, and expert instructors.",
+                    "provider": {
+                        "@type": "Organization",
+                        "name": "MX Academy"
+                    }
+                },
+                "price": "100",
+                "priceCurrency": "USD"
+            }]
+        }
+    }
+    </script>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+            hamburger.innerHTML = navLinks.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : 
+                '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        const navItems = document.querySelectorAll('.nav-links a');
+        navItems.forEach(item => {
+            item.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Scroll animations
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        
+        fadeElements.forEach(element => {
+            fadeInObserver.observe(element);
+        });
+
+        // Form submission
+        const bookingForm = document.getElementById('bookingForm');
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your booking request! We will contact you shortly to confirm your session.');
+            bookingForm.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
